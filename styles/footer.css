@@ -1,10 +1,25 @@
 footer{
     display: flex;
-    padding-block: 24px;
-    gap: 24px;
-    font: 14px/150% var(--font-family);
+    flex-direction: column;
+    padding-block: 1rem;
+    gap: 1rem;
+    font: var(--text-md);
+    align-items: center;
 }
 
-footer span:nth-child(1){
-    margin-right: auto;
-} 
+.row{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+@media (width >= 80em){
+    footer{
+        flex-direction: row;
+        padding-block: 1.5rem;
+    }
+    
+    footer span:nth-child(1){
+        margin-right: auto;
+    } 
+}
